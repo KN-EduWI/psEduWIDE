@@ -1,0 +1,31 @@
+{
+  "name": "pseduwide",
+  "private": true,
+  "homepage": "https://thevtv.github.io/EduWI-interpreter-test/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TheVTV/EduWI-interpreter-test.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist -r https://github.com/TheVTV/EduWI-interpreter-test.git",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^1.27.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.4",
+    "gh-pages": "^6.3.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7"
+  }
+}
